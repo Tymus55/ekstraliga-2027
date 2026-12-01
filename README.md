@@ -63,7 +63,7 @@ Szczegóły: `backtest_results.csv`, cache sezonów w `historical/`.
 ## Ograniczenia modelu
 
 - Ranking sezonu wychodzi lepiej niż typowanie mistrza; procenty złota nie są dobrze skalibrowane.
-- Składy meczowe 2027 są założeniem; transfery, kontuzje i decyzje trenerskie w trakcie sezonu nie są modelowane.
+- Składy meczowe 2027 są założeniem; kontuzje i decyzje trenerskie w trakcie sezonu nie są modelowane.
 - Ratingi zawodników są stałe przez cały sezon (bez formy, regresji do średniej ani rotacji).
 - Parametry (`HTA`, szum toru, siła prioru `k`, μ pozycji, kara zmęczenia kevlaru) są dobrane ekspercko, nie estymowane z danych.
 - Juniorzy i rezerwowi bez historii mocno zależą od prioru pozycji.
