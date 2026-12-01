@@ -14,3 +14,4 @@ stats_*
 missing_riders.json
 slug_cache.json
 promotion_avg_drop.csv
+historical/backtest_detail_*.csv

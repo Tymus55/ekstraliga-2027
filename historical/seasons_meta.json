@@ -1,0 +1,4718 @@
+{
+  "Ekstraliga:2013": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Zielona Góra",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Toruń",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Tarnów",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Wrocław",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Rzeszów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 9,
+        "team": "Bydgoszcz",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 10,
+        "team": "Gniezno",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Zielona Góra",
+        "M": 18.0,
+        "W": 13.0,
+        "D": 2.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 34.0,
+        "diff": 133.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Częstochowa",
+        "M": 18.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 6.0,
+        "Pts": 30.0,
+        "diff": 75.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Toruń",
+        "M": 18.0,
+        "W": 10.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 8.0,
+        "Pts": 29.0,
+        "diff": 103.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Tarnów",
+        "M": 18.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 5.0,
+        "Pts": 25.0,
+        "diff": 42.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Gorzów",
+        "M": 18.0,
+        "W": 9.0,
+        "D": 2.0,
+        "L": 7.0,
+        "B": 4.0,
+        "Pts": 24.0,
+        "diff": 61.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Leszno",
+        "M": 18.0,
+        "W": 8.0,
+        "D": 2.0,
+        "L": 8.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 68.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Wrocław",
+        "M": 18.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 4.0,
+        "Pts": 19.0,
+        "diff": -30.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Rzeszów",
+        "M": 18.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": -104.0
+      },
+      {
+        "rs_place": 9,
+        "team": "Bydgoszcz",
+        "M": 18.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 12.0,
+        "B": 1.0,
+        "Pts": 13.0,
+        "diff": -131.0
+      },
+      {
+        "rs_place": 10,
+        "team": "Gniezno",
+        "M": 18.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 14.0,
+        "B": 1.0,
+        "Pts": 8.0,
+        "diff": -217.0
+      }
+    ],
+    "n_riders": 101
+  },
+  "1 liga:2013": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Gdańsk",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Lublin",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Ostrów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 7,
+        "team": "Rawicz",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Gdańsk",
+        "M": 12.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 23.0,
+        "diff": 50.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Grudziądz",
+        "M": 12.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 74.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Lublin",
+        "M": 12.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 16.0,
+        "diff": 66.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Daugavpils",
+        "M": 12.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 15.0,
+        "diff": 28.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Łódź",
+        "M": 12.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 2.0,
+        "Pts": 15.0,
+        "diff": 20.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Ostrów",
+        "M": 12.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 2.0,
+        "Pts": 14.0,
+        "diff": -15.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rawicz",
+        "M": 12.0,
+        "W": 1.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 0.0,
+        "Pts": 2.0,
+        "diff": -223.0
+      }
+    ],
+    "n_riders": 98
+  },
+  "Ekstraliga:2014": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Gorzów",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Leszno",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Tarnów",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Wrocław",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Częstochowa",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 8,
+        "team": "Gdańsk",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 1.0,
+        "L": 1.0,
+        "B": 7.0,
+        "Pts": 32.0,
+        "diff": 240.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 1.0,
+        "L": 4.0,
+        "B": 5.0,
+        "Pts": 24.0,
+        "diff": 113.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 20.0,
+        "diff": 102.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": 35.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 15.0,
+        "diff": 136.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 3.0,
+        "Pts": 10.0,
+        "diff": -102.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -147.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 0.0,
+        "L": 12.0,
+        "B": 0.0,
+        "Pts": 4.0,
+        "diff": -377.0
+      }
+    ],
+    "n_riders": 78
+  },
+  "1 liga:2014": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Rzeszów",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Lublin",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 7.0,
+        "Pts": 24.0,
+        "diff": 158.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 46.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 19.0,
+        "diff": 61.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Gniezno",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 1.0,
+        "Pts": 17.0,
+        "diff": -64.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 4.0,
+        "Pts": 16.0,
+        "diff": -2.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Daugavpils",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 16.0,
+        "diff": -64.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 2.0,
+        "Pts": 15.0,
+        "diff": -60.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 2.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 9.0,
+        "diff": -75.0
+      }
+    ],
+    "n_riders": 95
+  },
+  "Ekstraliga:2015": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Tarnów",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Rzeszów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Grudziądz",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 5.0,
+        "Pts": 29.0,
+        "diff": 89.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 21.0,
+        "diff": 17.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 5.0,
+        "Pts": 18.0,
+        "diff": 68.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": 27.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 16.0,
+        "diff": -1.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": 10.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 13.0,
+        "diff": -26.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 0.0,
+        "Pts": 10.0,
+        "diff": -184.0
+      }
+    ],
+    "n_riders": 76
+  },
+  "1 liga:2015": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Rybnik",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Wanda Kraków",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Daugavpils",
+        "M": 12.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 5.0,
+        "Pts": 25.0,
+        "diff": 147.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Rybnik",
+        "M": 12.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 24.0,
+        "diff": 207.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Ostrów",
+        "M": 12.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 115.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Bydgoszcz",
+        "M": 12.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": 11.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Wanda Kraków",
+        "M": 12.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -128.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Łódź",
+        "M": 12.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 1.0,
+        "Pts": 10.0,
+        "diff": -124.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Gniezno",
+        "M": 12.0,
+        "W": 0.0,
+        "D": 1.0,
+        "L": 11.0,
+        "B": 0.0,
+        "Pts": 1.0,
+        "diff": -228.0
+      }
+    ],
+    "n_riders": 90
+  },
+  "Ekstraliga:2016": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Gorzów",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Toruń",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Zielona Góra",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Wrocław",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Tarnów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 1.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 27.0,
+        "diff": 111.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 1.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 27.0,
+        "diff": 101.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 78.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 2.0,
+        "Pts": 17.0,
+        "diff": 26.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 2.0,
+        "Pts": 16.0,
+        "diff": -18.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 3.0,
+        "Pts": 12.0,
+        "diff": -59.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 2.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -72.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -167.0
+      }
+    ],
+    "n_riders": 74
+  },
+  "1 liga:2016": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Częstochowa",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Rzeszów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Piła",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Wanda Kraków",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 9,
+        "team": "Krosno",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 10,
+        "team": "Opole",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 11,
+        "team": "Rawicz",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Łódź",
+        "M": 18.0,
+        "W": 16.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 10.0,
+        "Pts": 42.0,
+        "diff": 290.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Daugavpils",
+        "M": 18.0,
+        "W": 13.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 8.0,
+        "Pts": 34.0,
+        "diff": 154.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Częstochowa",
+        "M": 18.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 6.0,
+        "Pts": 30.0,
+        "diff": 125.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Rzeszów",
+        "M": 18.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 4.0,
+        "Pts": 26.0,
+        "diff": -14.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Piła",
+        "M": 18.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 7.0,
+        "Pts": 25.0,
+        "diff": 70.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gdańsk",
+        "M": 18.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 71.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Wanda Kraków",
+        "M": 18.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 5.0,
+        "Pts": 21.0,
+        "diff": -32.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Bydgoszcz",
+        "M": 18.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 13.0,
+        "B": 2.0,
+        "Pts": 12.0,
+        "diff": -176.0
+      },
+      {
+        "rs_place": 9,
+        "team": "Krosno",
+        "M": 18.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 13.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": -144.0
+      },
+      {
+        "rs_place": 10,
+        "team": "Opole",
+        "M": 11.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 9.0,
+        "diff": -126.0
+      },
+      {
+        "rs_place": 11,
+        "team": "Rawicz",
+        "M": 11.0,
+        "W": 1.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 0.0,
+        "Pts": 2.0,
+        "diff": -218.0
+      }
+    ],
+    "n_riders": 152
+  },
+  "Ekstraliga:2017": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Gorzów",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Rybnik",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 2.0,
+        "L": 3.0,
+        "B": 5.0,
+        "Pts": 25.0,
+        "diff": 48.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 1.0,
+        "L": 4.0,
+        "B": 6.0,
+        "Pts": 25.0,
+        "diff": 75.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 2.0,
+        "L": 4.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 70.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 86.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 2.0,
+        "Pts": 17.0,
+        "diff": -61.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 10.0,
+        "diff": -63.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 2.0,
+        "Pts": 8.0,
+        "diff": -74.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 1.0,
+        "Pts": 8.0,
+        "diff": -81.0
+      }
+    ],
+    "n_riders": 79
+  },
+  "1 liga:2017": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Tarnów",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Piła",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Wanda Kraków",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Rzeszów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 8,
+        "team": "Bydgoszcz",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 7.0,
+        "Pts": 31.0,
+        "diff": 228.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 2.0,
+        "L": 4.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 66.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Daugavpils",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 6.0,
+        "Pts": 20.0,
+        "diff": 38.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 3.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 19.0,
+        "diff": 55.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Piła",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": -27.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Wanda Kraków",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 1.0,
+        "Pts": 15.0,
+        "diff": -61.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -107.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 1.0,
+        "D": 1.0,
+        "L": 12.0,
+        "B": 0.0,
+        "Pts": 3.0,
+        "diff": -192.0
+      }
+    ],
+    "n_riders": 83
+  },
+  "Ekstraliga:2018": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Gorzów",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Wrocław",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Tarnów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 2.0,
+        "L": 2.0,
+        "B": 7.0,
+        "Pts": 29.0,
+        "diff": 168.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 21.0,
+        "diff": 43.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": 2.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": 54.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 5.0,
+        "Pts": 18.0,
+        "diff": -19.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 2.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 12.0,
+        "diff": -86.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -64.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 0.0,
+        "Pts": 10.0,
+        "diff": -98.0
+      }
+    ],
+    "n_riders": 75
+  },
+  "1 liga:2018": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Lublin",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Piła",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 8,
+        "team": "Wanda Kraków",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 1.0,
+        "L": 3.0,
+        "B": 5.0,
+        "Pts": 26.0,
+        "diff": 187.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 181.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gniezno",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 1.0,
+        "L": 4.0,
+        "B": 4.0,
+        "Pts": 23.0,
+        "diff": 66.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Daugavpils",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 21.0,
+        "diff": -4.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 18.0,
+        "diff": 47.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 15.0,
+        "diff": 40.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Piła",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -149.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Wanda Kraków",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 1.0,
+        "L": 11.0,
+        "B": 0.0,
+        "Pts": 5.0,
+        "diff": -368.0
+      }
+    ],
+    "n_riders": 89
+  },
+  "Ekstraliga:2019": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Częstochowa",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Lublin",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Toruń",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 1.0,
+        "L": 1.0,
+        "B": 7.0,
+        "Pts": 32.0,
+        "diff": 188.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 6.0,
+        "Pts": 26.0,
+        "diff": 69.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 46.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 19.0,
+        "diff": -24.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 16.0,
+        "diff": -2.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 11.0,
+        "diff": -54.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 8.0,
+        "B": 0.0,
+        "Pts": 11.0,
+        "diff": -70.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 0.0,
+        "L": 12.0,
+        "B": 1.0,
+        "Pts": 5.0,
+        "diff": -153.0
+      }
+    ],
+    "n_riders": 72
+  },
+  "1 liga:2019": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Rybnik",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Tarnów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Daugavpils",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Rybnik",
+        "M": 12.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 110.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Ostrów",
+        "M": 12.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 4.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": -8.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gniezno",
+        "M": 12.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 17.0,
+        "diff": 6.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Tarnów",
+        "M": 12.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": 16.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Gdańsk",
+        "M": 12.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": -32.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Daugavpils",
+        "M": 12.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 11.0,
+        "diff": -43.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Łódź",
+        "M": 12.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -49.0
+      }
+    ],
+    "n_riders": 67
+  },
+  "Ekstraliga:2020": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Gorzów",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Wrocław",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Lublin",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Rybnik",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 28.0,
+        "diff": 162.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 21.0,
+        "diff": 66.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 46.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 20.0,
+        "diff": 25.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 19.0,
+        "diff": 28.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": 56.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 10.0,
+        "diff": -102.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 1.0,
+        "D": 0.0,
+        "L": 13.0,
+        "B": 0.0,
+        "Pts": 2.0,
+        "diff": -281.0
+      }
+    ],
+    "n_riders": 86
+  },
+  "1 liga:2020": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Toruń",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Tarnów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Daugavpils",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 7.0,
+        "Pts": 29.0,
+        "diff": 240.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Gniezno",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 5.0,
+        "Pts": 25.0,
+        "diff": 67.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 22.0,
+        "diff": 42.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": -31.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 15.0,
+        "diff": -76.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 14.0,
+        "diff": -75.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 11.0,
+        "diff": -96.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Daugavpils",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -71.0
+      }
+    ],
+    "n_riders": 80
+  },
+  "Ekstraliga:2021": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Wrocław",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Lublin",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Gorzów",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Zielona Góra",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 6.0,
+        "Pts": 30.0,
+        "diff": 173.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 1.0,
+        "L": 4.0,
+        "B": 5.0,
+        "Pts": 24.0,
+        "diff": 44.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 43.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 54.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 4.0,
+        "Pts": 18.0,
+        "diff": 28.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 9.0,
+        "diff": -64.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 3.0,
+        "L": 9.0,
+        "B": 0.0,
+        "Pts": 7.0,
+        "diff": -158.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 1.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 6.0,
+        "diff": -120.0
+      }
+    ],
+    "n_riders": 72
+  },
+  "1 liga:2021": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Ostrów",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Krosno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Gniezno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Tarnów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 4.0,
+        "Pts": 24.0,
+        "diff": 52.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 2.0,
+        "L": 4.0,
+        "B": 6.0,
+        "Pts": 24.0,
+        "diff": 104.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 2.0,
+        "L": 4.0,
+        "B": 6.0,
+        "Pts": 24.0,
+        "diff": 83.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 1.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": 61.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 2.0,
+        "L": 7.0,
+        "B": 2.0,
+        "Pts": 14.0,
+        "diff": -26.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Gniezno",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 14.0,
+        "diff": -46.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 1.0,
+        "D": 0.0,
+        "L": 13.0,
+        "B": 1.0,
+        "Pts": 3.0,
+        "diff": -229.0
+      }
+    ],
+    "n_riders": 91
+  },
+  "Ekstraliga:2022": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Lublin",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Gorzów",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Częstochowa",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Toruń",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Wrocław",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Ostrów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 1.0,
+        "L": 1.0,
+        "B": 6.0,
+        "Pts": 31.0,
+        "diff": 168.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 6.0,
+        "Pts": 24.0,
+        "diff": 124.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 55.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": 2.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": 58.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 1.0,
+        "Pts": 15.0,
+        "diff": -12.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 12.0,
+        "diff": -136.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 0.0,
+        "D": 0.0,
+        "L": 14.0,
+        "B": 0.0,
+        "Pts": 0.0,
+        "diff": -259.0
+      }
+    ],
+    "n_riders": 72
+  },
+  "1 liga:2022": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Krosno",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Landshut",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Gniezno",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 1.0,
+        "L": 2.0,
+        "B": 7.0,
+        "Pts": 30.0,
+        "diff": 77.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 2.0,
+        "L": 3.0,
+        "B": 4.0,
+        "Pts": 24.0,
+        "diff": 153.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 44.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Landshut",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": -11.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 14.0,
+        "diff": -29.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": -50.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 11.0,
+        "diff": -62.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Gniezno",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 11.0,
+        "diff": -122.0
+      }
+    ],
+    "n_riders": 82
+  },
+  "Ekstraliga:2023": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Lublin",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Toruń",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Krosno",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 6.0,
+        "Pts": 30.0,
+        "diff": 124.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 28.0,
+        "diff": 187.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 2.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 20.0,
+        "diff": 54.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 3.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": 11.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 8.0,
+        "B": 4.0,
+        "Pts": 15.0,
+        "diff": -42.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 11.0,
+        "diff": -98.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 2.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -61.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -175.0
+      }
+    ],
+    "n_riders": 80
+  },
+  "1 liga:2023": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Zielona Góra",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Landshut",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      },
+      {
+        "place": 6,
+        "team": "Gdańsk",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Poznań",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 14.0,
+        "D": 0.0,
+        "L": 0.0,
+        "B": 7.0,
+        "Pts": 35.0,
+        "diff": 232.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 21.0,
+        "diff": 18.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 21.0,
+        "diff": 22.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 4.0,
+        "Pts": 18.0,
+        "diff": -28.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Landshut",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 15.0,
+        "diff": -56.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 12.0,
+        "diff": -45.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -93.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Poznań",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 0.0,
+        "Pts": 8.0,
+        "diff": -50.0
+      }
+    ],
+    "n_riders": 81
+  },
+  "Ekstraliga:2024": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Lublin",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Toruń",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Leszno",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 12.0,
+        "D": 0.0,
+        "L": 2.0,
+        "B": 7.0,
+        "Pts": 31.0,
+        "diff": 162.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 4.0,
+        "Pts": 19.0,
+        "diff": 30.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": -37.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 15.0,
+        "diff": -7.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 14.0,
+        "diff": -58.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 2.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": -33.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 2.0,
+        "L": 8.0,
+        "B": 2.0,
+        "Pts": 12.0,
+        "diff": -50.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 1.0,
+        "L": 8.0,
+        "B": 0.0,
+        "Pts": 11.0,
+        "diff": -87.0
+      }
+    ],
+    "n_riders": 76
+  },
+  "1 liga:2024": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Rybnik",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Poznań",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Krosno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Rzeszów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Gdańsk",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 28.0,
+        "diff": 126.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 7.0,
+        "Pts": 27.0,
+        "diff": 161.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 5.0,
+        "Pts": 23.0,
+        "diff": 63.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 19.0,
+        "diff": -18.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Poznań",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": -16.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 3.0,
+        "Pts": 13.0,
+        "diff": -54.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 1.0,
+        "Pts": 9.0,
+        "diff": -80.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Gdańsk",
+        "M": 14.0,
+        "W": 1.0,
+        "D": 1.0,
+        "L": 12.0,
+        "B": 0.0,
+        "Pts": 3.0,
+        "diff": -182.0
+      }
+    ],
+    "n_riders": 86
+  },
+  "Ekstraliga:2025": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Toruń",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Lublin",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Wrocław",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Częstochowa",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Rybnik",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 13.0,
+        "D": 0.0,
+        "L": 1.0,
+        "B": 7.0,
+        "Pts": 33.0,
+        "diff": 260.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 6.0,
+        "Pts": 26.0,
+        "diff": 115.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 1.0,
+        "L": 3.0,
+        "B": 5.0,
+        "Pts": 26.0,
+        "diff": 111.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 4.0,
+        "Pts": 18.0,
+        "diff": 56.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 0.0,
+        "L": 8.0,
+        "B": 3.0,
+        "Pts": 15.0,
+        "diff": -108.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 10.0,
+        "diff": -118.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 0.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 7.0,
+        "diff": -111.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 0.0,
+        "L": 12.0,
+        "B": 0.0,
+        "Pts": 4.0,
+        "diff": -205.0
+      }
+    ],
+    "n_riders": 80
+  },
+  "1 liga:2025": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Leszno",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Bydgoszcz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Krosno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Rzeszów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Poznań",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Tarnów",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 13.0,
+        "D": 0.0,
+        "L": 1.0,
+        "B": 7.0,
+        "Pts": 33.0,
+        "diff": 274.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 11.0,
+        "D": 0.0,
+        "L": 3.0,
+        "B": 6.0,
+        "Pts": 28.0,
+        "diff": 177.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 21.0,
+        "diff": 31.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 18.0,
+        "diff": -23.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Poznań",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 5.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 17.0,
+        "diff": -42.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 9.0,
+        "diff": -129.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 3.0,
+        "D": 1.0,
+        "L": 10.0,
+        "B": 1.0,
+        "Pts": 8.0,
+        "diff": -91.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Tarnów",
+        "M": 14.0,
+        "W": 2.0,
+        "D": 1.0,
+        "L": 11.0,
+        "B": 1.0,
+        "Pts": 6.0,
+        "diff": -197.0
+      }
+    ],
+    "n_riders": 74
+  },
+  "Ekstraliga:2026": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Toruń",
+        "note": "GOLD MEDAL",
+        "gold": true,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Wrocław",
+        "note": "SILVER MEDAL",
+        "gold": false,
+        "silver": true,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Lublin",
+        "note": "BRONZE MEDAL",
+        "gold": false,
+        "silver": false,
+        "bronze": true,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Leszno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Grudziądz",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Zielona Góra",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Gorzów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Częstochowa",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Wrocław",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 7.0,
+        "Pts": 27.0,
+        "diff": 94.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Toruń",
+        "M": 14.0,
+        "W": 10.0,
+        "D": 0.0,
+        "L": 4.0,
+        "B": 4.0,
+        "Pts": 24.0,
+        "diff": 107.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Lublin",
+        "M": 14.0,
+        "W": 9.0,
+        "D": 0.0,
+        "L": 5.0,
+        "B": 4.0,
+        "Pts": 22.0,
+        "diff": 73.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Leszno",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 0.0,
+        "L": 6.0,
+        "B": 5.0,
+        "Pts": 21.0,
+        "diff": 72.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Grudziądz",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 1.0,
+        "L": 6.0,
+        "B": 2.0,
+        "Pts": 17.0,
+        "diff": 11.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Gorzów",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 1.0,
+        "L": 7.0,
+        "B": 3.0,
+        "Pts": 16.0,
+        "diff": 13.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Zielona Góra",
+        "M": 14.0,
+        "W": 5.0,
+        "D": 0.0,
+        "L": 9.0,
+        "B": 1.0,
+        "Pts": 11.0,
+        "diff": -100.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Częstochowa",
+        "M": 14.0,
+        "W": 0.0,
+        "D": 0.0,
+        "L": 14.0,
+        "B": 0.0,
+        "Pts": 0.0,
+        "diff": -270.0
+      }
+    ],
+    "n_riders": 90
+  },
+  "1 liga:2026": {
+    "final": [
+      {
+        "place": 1,
+        "team": "Bydgoszcz",
+        "note": "PROMOTED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 2,
+        "team": "Poznań",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 3,
+        "team": "Rybnik",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 4,
+        "team": "Łódź",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 5,
+        "team": "Rzeszów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 6,
+        "team": "Krosno",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 7,
+        "team": "Ostrów",
+        "note": "",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": false
+      },
+      {
+        "place": 8,
+        "team": "Piła",
+        "note": "RELEGATED",
+        "gold": false,
+        "silver": false,
+        "bronze": false,
+        "relegated": true
+      }
+    ],
+    "rs": [
+      {
+        "rs_place": 1,
+        "team": "Bydgoszcz",
+        "M": 14.0,
+        "W": 14.0,
+        "D": 0.0,
+        "L": 0.0,
+        "B": 7.0,
+        "Pts": 35.0,
+        "diff": 273.0
+      },
+      {
+        "rs_place": 2,
+        "team": "Poznań",
+        "M": 14.0,
+        "W": 8.0,
+        "D": 1.0,
+        "L": 5.0,
+        "B": 3.0,
+        "Pts": 20.0,
+        "diff": 1.0
+      },
+      {
+        "rs_place": 3,
+        "team": "Rybnik",
+        "M": 14.0,
+        "W": 7.0,
+        "D": 0.0,
+        "L": 7.0,
+        "B": 5.0,
+        "Pts": 19.0,
+        "diff": 47.0
+      },
+      {
+        "rs_place": 4,
+        "team": "Łódź",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": -42.0
+      },
+      {
+        "rs_place": 5,
+        "team": "Rzeszów",
+        "M": 14.0,
+        "W": 6.0,
+        "D": 2.0,
+        "L": 6.0,
+        "B": 3.0,
+        "Pts": 17.0,
+        "diff": -21.0
+      },
+      {
+        "rs_place": 6,
+        "team": "Piła",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 1.0,
+        "L": 9.0,
+        "B": 2.0,
+        "Pts": 11.0,
+        "diff": -161.0
+      },
+      {
+        "rs_place": 7,
+        "team": "Ostrów",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 3.0,
+        "Pts": 11.0,
+        "diff": -61.0
+      },
+      {
+        "rs_place": 8,
+        "team": "Krosno",
+        "M": 14.0,
+        "W": 4.0,
+        "D": 0.0,
+        "L": 10.0,
+        "B": 2.0,
+        "Pts": 10.0,
+        "diff": -36.0
+      }
+    ],
+    "n_riders": 92
+  }
+}

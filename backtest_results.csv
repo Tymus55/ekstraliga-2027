@@ -1,0 +1,13 @@
+﻿year,champion,p_gold_actual_champ,pred_champion,champ_hit,spearman_rs_pts,spearman_final,rs_top4_hit,final_top4_hit,brier_gold,brier_releg,pred_relegated,actual_relegated,releg_hit
+2015,Leszno,0.171,Zielona Góra,0,0.287,0.31,2,2,0.1259,0.1057,Rzeszów,Grudziądz,0
+2016,Gorzów,0.189,Toruń,0,0.419,0.5,3,3,0.1136,0.0888,Grudziądz,Tarnów,0
+2017,Leszno,0.259,Gorzów,0,0.655,0.762,4,4,0.0973,0.0872,Grudziądz,Rybnik,0
+2018,Leszno,0.298,Leszno,1,0.699,0.81,3,3,0.0807,0.0649,Tarnów,Tarnów,1
+2019,Leszno,0.399,Leszno,1,0.838,0.714,3,3,0.0561,0.1288,Lublin,Toruń,0
+2020,Leszno,0.34,Leszno,1,0.627,0.643,3,3,0.0703,0.0006,Rybnik,Rybnik,1
+2021,Wrocław,0.113,Leszno,0,0.69,0.643,3,3,0.1537,0.1475,Grudziądz,Zielona Góra,0
+2022,Lublin,0.01,Gorzów,0,0.357,0.429,2,2,0.1705,0.0597,Ostrów,Ostrów,1
+2023,Lublin,0.332,Wrocław,0,0.81,0.881,3,4,0.0825,0.0544,Krosno,Krosno,1
+2024,Lublin,0.639,Lublin,1,0.587,0.524,3,3,0.0214,0.1809,Grudziądz,Leszno,0
+2025,Toruń,0.067,Lublin,0,0.922,0.81,3,3,0.1707,0.0474,Rybnik,Rybnik,1
+2026,Toruń,0.105,Wrocław,0,0.81,0.833,3,3,0.1288,0.0066,Częstochowa,Częstochowa,1
