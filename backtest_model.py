@@ -17,20 +17,19 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# Reuse match / season engine pieces from the 2027 simulator
+import simulate_ekstraliga_2027 as sim
 from simulate_ekstraliga_2027 import (
-    HEATS_1_13,
     HTA_DEFAULT,
+    H_EXPECTED,
     K_PRIOR,
     MU_BY_POS,
-    NUM_TO_SLOT,
+    N_ROSTER,
+    P0_INJURY,
     TARGET_AVG,
     TRACK_NOISE_BYD,
     TRACK_NOISE_DEFAULT,
     W25,
     W26,
-    _FIXED_SIDES,
-    _FIXED_SLOTS,
     hta_lub,
     simulate_matches_batch,
 )
@@ -44,6 +43,7 @@ PROMO = 0.78
 N_SEASONS = 3_000
 RNG_SEED = 2027
 MIN_RIDES_LINEUP = 20
+USE_INJURIES = True
 YEARS_LEAGUE = list(range(2013, 2027))  # priors need 2013–14
 BACKTEST_YEARS = list(range(2015, 2027))
 
@@ -236,108 +236,157 @@ def prior_rating(row_prev: dict | None, row_prev2: dict | None, pos: str) -> flo
     return float(num / den)
 
 
+def _p_injury_heats(h25: float | None, h26: float | None, pos: str) -> float:
+    hexp = H_EXPECTED.get(pos, 55.0)
+    a26 = 1.0 if h26 is None else float(min(h26 / hexp, 1.0))
+    a25 = 1.0 if h25 is None else float(min(h25 / hexp, 1.0))
+    avail = (W26 * a26 + W25 * a25) / (W26 + W25)
+    m_hist = float(np.clip(1.0 + 0.8 * (0.85 - avail), 0.85, 1.45))
+    return float(np.clip(P0_INJURY * m_hist, 0.015, 0.060))
+
+
+def _map_team_codes(teams: list[str]) -> list[str]:
+    """Map historical club names → simulator TEAM_ORDER codes (GRU/BYD/LUB special)."""
+    fillers = ["TOR", "WRO", "ZIE", "GOR", "LES", "CZE", "RYB", "OST", "TAR", "PILA"]
+    codes: list[str] = []
+    used: set[str] = set()
+    fi = 0
+    for t in teams:
+        if "Grudziądz" in t:
+            c = "GRU"
+        elif "Bydgoszcz" in t:
+            c = "BYD"
+        elif "Lublin" in t:
+            c = "LUB"
+        else:
+            while fillers[fi] in used:
+                fi += 1
+            c = fillers[fi]
+            fi += 1
+        codes.append(c)
+        used.add(c)
+    return codes
+
+
 def build_lineup_ratings(
     season_riders: pd.DataFrame,
     hist: pd.DataFrame,
     year: int,
-) -> tuple[list[str], np.ndarray, list[list[str]]]:
-    """Return team_names order, theta[8,7], rider names."""
+) -> tuple[list[str], np.ndarray, np.ndarray, np.ndarray, list[list[str]]]:
+    """Return teams, theta[8,8], r_raw[8,7], p_injury[8,8], rider names."""
     teams = []
-    # prefer RS order if available via unique teams from riders
     for t in season_riders["team"].tolist():
         if t not in teams:
             teams.append(t)
     assert len(teams) == 8, f"{year}: expected 8 teams, got {teams}"
 
-    # index prior seasons by slug (prefer Ekstraliga over 1 liga same year)
     def best_row(y: int, slug: str) -> dict | None:
         sub = hist[(hist["year"] == y) & (hist["slug"] == slug)]
         if sub.empty:
             return None
-        # prefer Ekstraliga
         ek = sub[sub["league"] == "Ekstraliga"]
         row = (ek if not ek.empty else sub).sort_values("R", ascending=False).iloc[0]
         return row.to_dict()
 
-    theta = np.zeros((8, 7), dtype=np.float64)
-    r_raw_all = []
+    def heats_from_prior(slug: str) -> tuple[float | None, float | None]:
+        p1, p2 = best_row(year - 1, slug), best_row(year - 2, slug)
+        h26 = float(p1["R"]) if p1 is not None else None
+        h25 = float(p2["R"]) if p2 is not None else None
+        return h25, h26
+
+    theta = np.zeros((8, N_ROSTER), dtype=np.float64)
+    r_raw = np.zeros((8, 7), dtype=np.float64)
+    p_inj = np.zeros((8, N_ROSTER), dtype=np.float64)
     names: list[list[str]] = []
+    r_i_all = np.zeros((8, N_ROSTER), dtype=np.float64)
 
     for ti, team in enumerate(teams):
         sub = season_riders[season_riders["team"] == team].copy()
         sub = sub[sub["R"] >= MIN_RIDES_LINEUP].sort_values(
             ["Avg", "R"], ascending=[False, False]
         )
-        if len(sub) < 7:
-            # relax threshold
+        if len(sub) < 8:
             sub = season_riders[season_riders["team"] == team].sort_values(
                 ["R", "Avg"], ascending=[False, False]
-            ).head(12)
-        # assign slots by age
+            ).head(14)
+
         seniors, u24s, juniors, rest = [], [], [], []
         for _, r in sub.iterrows():
             age = r["age"] if pd.notna(r["age"]) else 28
-            item = r
             if age <= 21:
-                juniors.append(item)
+                juniors.append(r)
             elif age <= 24:
-                u24s.append(item)
+                u24s.append(r)
             elif age >= 25:
-                seniors.append(item)
+                seniors.append(r)
             else:
-                rest.append(item)
+                rest.append(r)
 
-        slots: list = [None] * 7
-        # fill seniors 0-3
+        slots: list = [None] * N_ROSTER
+        used: set[str] = set()
         pool_s = seniors + rest + u24s + juniors
-        used = set()
         for si in range(4):
             for cand in pool_s:
                 if cand["slug"] not in used:
                     slots[si] = cand
                     used.add(cand["slug"])
                     break
-        # U24
         for cand in u24s + seniors + juniors + rest:
             if cand["slug"] not in used:
                 slots[4] = cand
                 used.add(cand["slug"])
                 break
-        # juniors
-        for ji, si in enumerate((5, 6)):
+        for si in (5, 6):
             for cand in juniors + u24s + rest + seniors:
                 if cand["slug"] not in used:
                     slots[si] = cand
                     used.add(cand["slug"])
                     break
+        for cand in juniors + u24s + rest + seniors:
+            if cand["slug"] not in used:
+                slots[7] = cand
+                used.add(cand["slug"])
+                break
 
-        # last resort fill
-        for si in range(7):
+        for si in range(N_ROSTER):
             if slots[si] is None:
                 for _, cand in sub.iterrows():
                     if cand["slug"] not in used:
                         slots[si] = cand
                         used.add(cand["slug"])
                         break
-        assert all(s is not None for s in slots), f"incomplete lineup {year} {team}"
+        # synthetic reserve if still missing
+        if slots[7] is None:
+            slots[7] = slots[6]
 
+        assert all(s is not None for s in slots[:7]), f"incomplete lineup {year} {team}"
+
+        pos_all = POS_ORDER + ["Junior rez."]
         team_names_riders = []
-        team_r = []
-        for si, pos in enumerate(POS_ORDER):
+        for si, pos in enumerate(pos_all):
             rider = slots[si]
             prev = best_row(year - 1, rider["slug"])
             prev2 = best_row(year - 2, rider["slug"])
             r_i = prior_rating(prev, prev2, pos)
-            team_r.append(r_i)
+            r_i_all[ti, si] = r_i
+            h25, h26 = heats_from_prior(rider["slug"])
+            p_inj[ti, si] = _p_injury_heats(h25, h26, pos)
             team_names_riders.append(str(rider["rider"]))
-        r_raw_all.append(team_r)
+            if si < 7:
+                r_raw[ti, si] = r_i
         names.append(team_names_riders)
 
-    r_raw = np.array(r_raw_all, dtype=np.float64)
+    # GRU-style kevlar if Grudziądz present: fatigue blend of J1/J2 into U24
+    for ti, team in enumerate(teams):
+        if "Grudziądz" in team:
+            r_i_all[ti, 4] = 0.90 * 0.5 * (r_i_all[ti, 5] + r_i_all[ti, 6])
+            r_raw[ti, 4] = r_i_all[ti, 4]
+
     league_avg = float(r_raw.mean())
-    r_scaled = np.clip(r_raw * (TARGET_AVG / league_avg), 0.05, 2.95)
+    r_scaled = np.clip(r_i_all * (TARGET_AVG / league_avg), 0.05, 2.95)
     theta = np.log(r_scaled / (3.0 - r_scaled))
-    return teams, theta, names
+    r_raw = np.clip(r_raw * (TARGET_AVG / league_avg), 0.05, 2.95)
+    return teams, theta, r_raw, p_inj, names
 
 
 def build_fixtures(teams: list[str]) -> list[tuple[int, int, int]]:
@@ -503,9 +552,62 @@ def spearman(a: np.ndarray, b: np.ndarray) -> float:
     return float(ra.corr(rb))
 
 
+def _eval_year(
+    year: int,
+    teams: list[str],
+    res: dict[str, np.ndarray],
+    meta_final: list[dict],
+    meta_rs: list[dict],
+) -> dict:
+    final_map = {r["team"]: r for r in meta_final}
+    rs_map = {r["team"]: r for r in meta_rs}
+    actual_final = np.array([final_map[t]["place"] for t in teams], dtype=float)
+    actual_rs_pts = np.array(
+        [rs_map[t]["Pts"] if t in rs_map else np.nan for t in teams], dtype=float
+    )
+    champ = next(t for t, r in final_map.items() if r["place"] == 1)
+    releg = [t for t, r in final_map.items() if r.get("relegated") or r["place"] == 8]
+    ci = teams.index(champ)
+    p_champ = float(res["p_gold"][ci])
+
+    actual_top4 = {t for t, r in final_map.items() if r["place"] <= 4}
+    pred_top4 = {teams[i] for i in np.argsort(res["mean_place"])[:4]}
+    actual_rs_top4 = {t for t, r in rs_map.items() if r["rs_place"] <= 4}
+    pred_rs_top4 = {teams[i] for i in np.argsort(-res["mean_rs"])[:4]}
+
+    y_gold = (actual_final == 1).astype(float)
+    y_rel = (actual_final == 8).astype(float)
+    pred_champ = teams[int(np.argmax(res["p_gold"]))]
+    pred_rel = teams[int(np.argmax(res["p_relegated"]))]
+
+    return {
+        "year": year,
+        "injuries": int(USE_INJURIES),
+        "champion": champ,
+        "p_gold_actual_champ": round(p_champ, 3),
+        "pred_champion": pred_champ,
+        "champ_hit": int(pred_champ == champ),
+        "spearman_rs_pts": round(spearman(res["mean_rs"], actual_rs_pts), 3),
+        "spearman_final": round(spearman(res["mean_place"], actual_final), 3),
+        "rs_top4_hit": len(actual_rs_top4 & pred_rs_top4),
+        "final_top4_hit": len(actual_top4 & pred_top4),
+        "brier_gold": round(float(np.mean((res["p_gold"] - y_gold) ** 2)), 4),
+        "brier_releg": round(float(np.mean((res["p_relegated"] - y_rel) ** 2)), 4),
+        "pred_relegated": pred_rel,
+        "actual_relegated": ", ".join(releg) if releg else teams[int(np.argmax(actual_final))],
+        "releg_hit": int(pred_rel in (releg or [teams[int(np.argmax(actual_final))]])),
+        "_teams": teams,
+        "_res": res,
+        "_actual_final": actual_final,
+        "_actual_rs_pts": actual_rs_pts,
+        "_rs_map": rs_map,
+    }
+
+
 def run_backtest() -> pd.DataFrame:
     hist, meta = load_or_scrape()
     rows = []
+    original_team_order = list(sim.TEAM_ORDER)
 
     for year in BACKTEST_YEARS:
         key = f"Ekstraliga:{year}"
@@ -518,93 +620,55 @@ def run_backtest() -> pd.DataFrame:
             print(f"SKIP {year}: no riders")
             continue
 
-        teams, theta, _ = build_lineup_ratings(season, hist, year)
-        fixtures = build_fixtures(teams)
+        teams, theta, r_raw, p_inj, _names = build_lineup_ratings(season, hist, year)
+        codes = _map_team_codes(teams)
+        sim.TEAM_ORDER = codes
         rng = np.random.default_rng(RNG_SEED + year)
-        print(f"\n=== Backtest {year} ({N_SEASONS} seasons) ===")
+        mode = "Z KONTUZJAMI" if USE_INJURIES else "BEZ kontuzji"
+        print(f"\n=== Backtest {year} ({N_SEASONS} seasons, {mode}) ===")
         t0 = time.perf_counter()
-        res = simulate_seasons_generic(teams, theta, fixtures, N_SEASONS, rng)
+        if USE_INJURIES:
+            raw = sim._simulate_seasons_with_injuries(
+                theta, p_inj, r_raw, N_SEASONS, rng
+            )
+            res = {
+                "rs_points": raw["rs_points"],
+                "final_place": raw["final_place"],
+                "mean_rs": raw["rs_points"].mean(axis=0),
+                "p_gold": raw["gold"].mean(axis=0),
+                "p_medal": raw["medal"].mean(axis=0),
+                "p_playoff": raw["playoff"].mean(axis=0),
+                "p_relegated": raw["relegated"].mean(axis=0),
+                "mean_place": raw["final_place"].mean(axis=0),
+            }
+        else:
+            fixtures = build_fixtures(teams)
+            res = simulate_seasons_generic(
+                teams, theta[:, :7], fixtures, N_SEASONS, rng
+            )
         print(f"  done in {time.perf_counter() - t0:.1f}s")
 
-        final_map = {r["team"]: r for r in meta[key]["final"]}
-        rs_map = {r["team"]: r for r in meta[key]["rs"]}
-
-        # align actual places
-        actual_final = np.array([final_map[t]["place"] for t in teams], dtype=float)
-        actual_rs = np.array(
-            [rs_map[t]["rs_place"] if t in rs_map else np.nan for t in teams], dtype=float
-        )
-        actual_rs_pts = np.array(
-            [rs_map[t]["Pts"] if t in rs_map else np.nan for t in teams], dtype=float
-        )
-
-        pred_rs_rank = pd.Series(-res["mean_rs"]).rank(method="min").to_numpy()
-        pred_final_rank = pd.Series(res["mean_place"]).rank(method="min").to_numpy()
-
-        champ = next(t for t, r in final_map.items() if r["place"] == 1)
-        releg = [t for t, r in final_map.items() if r.get("relegated") or r["place"] == 8]
-        ci = teams.index(champ)
-        p_champ = float(res["p_gold"][ci])
-
-        # top4 overlap (final)
-        actual_top4 = {t for t, r in final_map.items() if r["place"] <= 4}
-        pred_top4 = {teams[i] for i in np.argsort(res["mean_place"])[:4]}
-        top4_hit = len(actual_top4 & pred_top4)
-
-        # RS top4
-        actual_rs_top4 = {t for t, r in rs_map.items() if r["rs_place"] <= 4}
-        pred_rs_top4 = {teams[i] for i in np.argsort(-res["mean_rs"])[:4]}
-        rs_top4_hit = len(actual_rs_top4 & pred_rs_top4)
-
-        sp_rs = spearman(res["mean_rs"], -actual_rs)  # higher pts ↔ lower place
-        # better: correlate mean_rs with actual points
-        sp_rs_pts = spearman(res["mean_rs"], actual_rs_pts)
-        sp_final = spearman(res["mean_place"], actual_final)
-
-        # Brier for gold: one-vs-all
-        y_gold = (actual_final == 1).astype(float)
-        brier_gold = float(np.mean((res["p_gold"] - y_gold) ** 2))
-
-        # relegation Brier for place 8
-        y_rel = (actual_final == 8).astype(float)
-        brier_rel = float(np.mean((res["p_relegated"] - y_rel) ** 2))
-
-        pred_champ = teams[int(np.argmax(res["p_gold"]))]
-        pred_rel = teams[int(np.argmax(res["p_relegated"]))]
-
-        row = {
-            "year": year,
-            "champion": champ,
-            "p_gold_actual_champ": round(p_champ, 3),
-            "pred_champion": pred_champ,
-            "champ_hit": int(pred_champ == champ),
-            "spearman_rs_pts": round(sp_rs_pts, 3),
-            "spearman_final": round(sp_final, 3),
-            "rs_top4_hit": rs_top4_hit,
-            "final_top4_hit": top4_hit,
-            "brier_gold": round(brier_gold, 4),
-            "brier_releg": round(brier_rel, 4),
-            "pred_relegated": pred_rel,
-            "actual_relegated": ", ".join(releg) if releg else teams[int(np.argmax(actual_final))],
-            "releg_hit": int(pred_rel in (releg or [teams[int(np.argmax(actual_final))]])),
-        }
-        rows.append(row)
-
+        row = _eval_year(year, teams, res, meta[key]["final"], meta[key]["rs"])
         print(
-            f"  champ {champ}: P(gold)={p_champ:.1%}  pred={pred_champ}  "
-            f"ρ_RS={sp_rs_pts:.2f}  ρ_final={sp_final:.2f}  "
-            f"top4 RS {rs_top4_hit}/4  final {top4_hit}/4"
+            f"  champ {row['champion']}: P(gold)={row['p_gold_actual_champ']:.1%}  "
+            f"pred={row['pred_champion']}  ρ_RS={row['spearman_rs_pts']:.2f}  "
+            f"ρ_final={row['spearman_final']:.2f}  "
+            f"top4 RS {row['rs_top4_hit']}/4  final {row['final_top4_hit']}/4"
         )
 
-        # per-team detail
         detail = []
+        rs_map = row.pop("_rs_map")
+        actual_final = row.pop("_actual_final")
+        actual_rs_pts = row.pop("_actual_rs_pts")
+        row.pop("_teams")
+        row.pop("_res")
         for i, t in enumerate(teams):
             detail.append(
                 {
                     "year": year,
                     "team": t,
                     "actual_final": int(actual_final[i]),
-                    "actual_rs": int(actual_rs[i]) if not np.isnan(actual_rs[i]) else None,
+                    "actual_rs": rs_map[t]["rs_place"] if t in rs_map else None,
                     "actual_rs_pts": actual_rs_pts[i],
                     "mean_rs_pred": round(float(res["mean_rs"][i]), 2),
                     "mean_place_pred": round(float(res["mean_place"][i]), 2),
@@ -617,15 +681,23 @@ def run_backtest() -> pd.DataFrame:
         pd.DataFrame(detail).to_csv(
             CACHE / f"backtest_detail_{year}.csv", index=False, encoding="utf-8-sig"
         )
+        rows.append(row)
 
+    sim.TEAM_ORDER = original_team_order
     out = pd.DataFrame(rows)
+    out_path = OUT / (
+        "backtest_results_injuries.csv" if USE_INJURIES else "backtest_results.csv"
+    )
+    out.to_csv(out_path, index=False, encoding="utf-8-sig")
     out.to_csv(OUT / "backtest_results.csv", index=False, encoding="utf-8-sig")
+    print(f"\nZapisano: {out_path}")
     return out
 
 
 def summarize(df: pd.DataFrame) -> None:
     print("\n" + "=" * 64)
-    print("BACKTEST SUMMARY 2015–2026")
+    inj = "Z KONTUZJAMI" if USE_INJURIES else "BEZ kontuzji"
+    print(f"BACKTEST SUMMARY 2015–2026 ({inj})")
     print("=" * 64)
     print(df.to_string(index=False))
     print()

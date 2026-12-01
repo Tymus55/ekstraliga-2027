@@ -35,22 +35,23 @@ python backtest_model.py
 ```
 
 Dane: [Polish Speedway Database](https://speedway.com.pl/) (Ekstraliga + 1 liga).  
-Dla sezonu **Y**: składy = zawodnicy, którzy realnie jeździli w Y; ratingi z sezonów **Y−1 / Y−2** (ten sam wzór Empirical Bayes + skala 1 ligi `×0.78`).  
-Play-offy w backteście jak w modelu 2027 (top 4 / bottom 4) — historycznie bywał inny format (np. ćwierćfinały).
+Dla sezonu **Y**: składy = zawodnicy, którzy realnie jeździli w Y; ratingi z sezonów **Y−1 / Y−2** (Empirical Bayes + skala 1 ligi `×0.78`).  
+Backtest domyślnie z **modelem kontuzji** (`USE_INJURIES=True` w `backtest_model.py`).  
+Play-offy jak w modelu 2027 (top 4 / bottom 4) — historycznie bywał inny format.
 
-| Metryka (12 sezonów) | Wynik | Orientacyjny losowy baseline |
-|----------------------|-------|------------------------------|
-| Trafienie mistrza (max P(złoto)) | **4/12 (33%)** | ~12,5% |
+| Metryka (12 sezonów, z kontuzjami + HTA torów) | Wynik | Losowy baseline |
+|-----------------------------------------------|-------|-----------------|
+| Trafienie mistrza | **3/12 (25%)** | ~12,5% |
 | Trafienie spadkowicza | **6/12 (50%)** | ~12,5% |
-| Śr. Spearman: prog. pkt RS vs realne pkt RS | **0,64** | ~0 |
-| Śr. Spearman: śr. miejsce końcowe vs realne | **0,66** | ~0 |
+| Śr. Spearman pkt RS | **0,66** | ~0 |
+| Śr. Spearman miejsce końcowe | **0,67** | ~0 |
 | Śr. overlap top 4 (finał) | **3,0 / 4** | ~2 / 4 |
 | Śr. P(złoto) dla realnego mistrza | **24%** | 12,5% |
-| Śr. Brier (złoto) | **0,106** | ~0,109 (uniform) |
+| Śr. Brier (złoto) | **0,103** | ~0,109 |
 
-**Wniosek:** model dość dobrze ustawia **hierarchię tabeli** (korelacja ~0,6–0,7, top 4 zwykle 3/4), ale **kalibracja mistrza jest słaba** (Brier ≈ losowy). Duże wpadki przy dużych przetasowaniach składów / sezonach przełomowych (np. Lublin 2022: realny mistrz miał w modelu ~1% złota).
+**Wniosek:** hierarchia tabeli OK (ρ≈0,66); mistrz nadal słabo skalibrowany. Lublin 2022 ≈2% w modelu.
 
-Szczegóły: `backtest_results.csv`, cache sezonów w `historical/`.
+Szczegóły: `backtest_results.csv` / `backtest_results_injuries.csv`, cache w `historical/`.
 
 ## Pliki w repo
 

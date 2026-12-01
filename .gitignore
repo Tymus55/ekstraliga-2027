@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 venv/
 wyniki_symulacji_2027.csv
+ryzyko_kontuzji_2027.csv
 prognoza_2027.png
 riders/
 *.html

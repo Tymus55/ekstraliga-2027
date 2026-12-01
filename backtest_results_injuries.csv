@@ -1,0 +1,13 @@
+﻿year,injuries,champion,p_gold_actual_champ,pred_champion,champ_hit,spearman_rs_pts,spearman_final,rs_top4_hit,final_top4_hit,brier_gold,brier_releg,pred_relegated,actual_relegated,releg_hit
+2015,1,Leszno,0.204,Zielona Góra,0,0.407,0.476,2,2,0.1167,0.0606,Grudziądz,Grudziądz,1
+2016,1,Gorzów,0.192,Toruń,0,0.371,0.452,3,3,0.1094,0.1173,Grudziądz,Tarnów,0
+2017,1,Leszno,0.25,Gorzów,0,0.655,0.762,4,4,0.0994,0.1109,Grudziądz,Rybnik,0
+2018,1,Leszno,0.236,Toruń,0,0.663,0.643,3,3,0.0971,0.0677,Tarnów,Tarnów,1
+2019,1,Leszno,0.325,Leszno,1,0.766,0.643,3,3,0.0705,0.141,Lublin,Toruń,0
+2020,1,Leszno,0.41,Leszno,1,0.771,0.833,3,3,0.0574,0.0046,Rybnik,Rybnik,1
+2021,1,Wrocław,0.152,Leszno,0,0.69,0.643,3,3,0.1332,0.1455,Grudziądz,Zielona Góra,0
+2022,1,Lublin,0.02,Gorzów,0,0.357,0.405,2,2,0.1671,0.0783,Grudziądz,Ostrów,0
+2023,1,Lublin,0.309,Wrocław,0,0.929,0.952,3,4,0.085,0.0713,Krosno,Krosno,1
+2024,1,Lublin,0.573,Lublin,1,0.611,0.548,3,3,0.0299,0.1686,Grudziądz,Leszno,0
+2025,1,Toruń,0.132,Lublin,0,0.922,0.81,3,3,0.1427,0.0578,Rybnik,Rybnik,1
+2026,1,Toruń,0.119,Wrocław,0,0.81,0.81,3,3,0.1223,0.007,Częstochowa,Częstochowa,1
